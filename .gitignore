@@ -53,3 +53,6 @@ cookies.txt
 vite.config.*.timestamp*
 /generated/prisma
 server/.mock-storage
+
+# Local submission archives
+leads-marketplace-upload.zip

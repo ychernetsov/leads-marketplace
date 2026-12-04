@@ -1,7 +1,7 @@
 {
   "name": "@leads-marketplace/source",
   "version": "0.0.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "nx run-many -t serve -p server client --output-style=stream",
     "dev:mocks": "npm run db:push:mocks && npm run db:generate:mocks && node scripts/ensure-mocks-seed.mjs && MOCKS=true concurrently -k -n server,client -c blue,magenta \"nx serve server -c mocks --output-style=stream\" \"wait-on -d 500 -t 180000 http-get://localhost:3000/ && nx serve client -c mocks --output-style=stream\"",

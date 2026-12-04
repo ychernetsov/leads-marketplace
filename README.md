@@ -2,6 +2,20 @@
 
 CSV dataset marketplace — React client + Express API + PostgreSQL (Prisma) + Cloudflare R2 + Stripe.
 
+Licensed under the [MIT License](LICENSE) at the repository root (full text is in `LICENSE`, not only in `package.json`).
+
+## Submitting as a zip
+
+If the upload tool says **no license file**, it is usually checking the **root of the zip**, not a nested folder. Do **not** zip the parent folder name.
+
+From this directory (`leads-marketplace/`):
+
+```sh
+./scripts/make-upload-zip.sh
+```
+
+That writes `leads-marketplace-upload.zip` in this folder with `LICENSE`, `package.json`, and `README.md` at the **top level** of the archive.
+
 ## Prerequisites
 
 - Node.js 22+
